@@ -35,7 +35,7 @@ This repository provides:
 ## Repository Structure
 
 ```text
-alicu/
+Alice-18th-Cracked/
 ├── Alice-Project/                                # Full Gradle Fabric Loom workspace
 │   ├── src/main/java/com/nnpg/alice/modules/     # All 47 recovered clean Java modules
 │   │   ├── combat/                               # AnchorAura++, CrystalAura++, KillAura++, etc. (11 modules)
@@ -156,8 +156,8 @@ To compile the mod and remap from Yarn source code to production Intermediary by
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/alicu.git
-cd alicu/Alice-Project
+git clone https://github.com/RadiantCpp/Alice-18th-Cracked.git
+cd Alice-18th-Cracked/Alice-Project
 
 # Build and remap using Fabric Loom (Java 21 required)
 ./gradlew remapJar
